@@ -23,12 +23,12 @@
 
 | Metric | Value |
 |---|---|
-| 🔥 Current Streak | **113 days** 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 |
-| 🏆 Longest Streak | **113 days** |
-| 📅 Days Journaling | **113** |
+| 🔥 Current Streak | **114 days** 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 |
+| 🏆 Longest Streak | **114 days** |
+| 📅 Days Journaling | **114** |
 | ☕ Java Files Logged | **31** |
-| 📦 Total Commits | **201** |
-| 🕒 Last Updated | **29 Nov 2026** |
+| 📦 Total Commits | **202** |
+| 🕒 Last Updated | **30 Nov 2026** |
 
 <!--STATS:END-->
 
